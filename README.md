@@ -4,7 +4,9 @@ Type a command inside Blender, in English or Arabic, and Claude changes the open
 
 [العربية](#العربية)
 
-![The command bar in English](images/bar-en.png)
+![Three commands typed in the command bar, each changing the scene](images/demo-en.gif)
+
+*This demo uses prepared replies and rendered pictures of the scene. The command bar and the changes come from the add-on itself. Real replies take longer. [Watch it as a video](images/demo-en.mp4).*
 
 This is an independent project. It is not made or endorsed by Anthropic or the Blender Foundation.
 
@@ -28,6 +30,8 @@ Press **Type a command**, write what you want, and press Enter. For example:
 - `Make the cube twice as big and move it to the right`
 - `Slow the ring down to half speed`
 - `Move the camera closer`
+
+![A word selected with a double-click](images/bar-en.png)
 
 | In the command bar | |
 |---|---|
@@ -60,7 +64,9 @@ Version 1.1.0: installing, the command bar and the code check, with automated te
 
 اكتب أمرك داخل بلندر، بالعربي أو بالإنجليزي، وClaude يغيّر المشهد المفتوح وأنت تشوف التغيير مباشرة.
 
-![شريط الكتابة بالعربي](images/bar-ar.png)
+![ثلاثة أوامر تُكتب في الشريط ويتغير المشهد بعد كل أمر](images/demo-ar.gif)
+
+*هذا العرض بردود جاهزة وصور مُخرَجة للمشهد، أما شريط الكتابة والتغييرات فمن الإضافة نفسها. الرد الحقيقي يأخذ وقتاً أطول. [شاهده كفيديو](images/demo-ar.mp4).*
 
 هذا مشروع مستقل، وليس من إنتاج Anthropic أو مؤسسة Blender ولا بدعم منهما.
 
@@ -85,6 +91,8 @@ Version 1.1.0: installing, the command bar and the code check, with automated te
 - `كبر المكعب مرتين وحركه لليمين`
 - `خلي الحلقة أبطأ`
 - `قرب الكاميرا`
+
+![كلمة محددة بضغطتين](images/bar-ar.png)
 
 ضغطة بالماوس تضع المؤشر، والسحب يحدد النص، والضغط مرتين يحدد الكلمة، وBackspace يحذف المحدد. زر **تراجع** يلغي آخر تغيير، وزر **الأصل** يرجّع ما تغيّر بالأوامر الجاهزة من مكان وحجم وتوقيت ولون.
 
