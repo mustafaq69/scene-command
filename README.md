@@ -20,7 +20,17 @@ This is an independent project. It is not made or endorsed by Anthropic or the B
 
 1. Download [scene_command-1.1.0.zip](dist/scene_command-1.1.0.zip). Do not unzip it.
 2. In Blender, open **Edit > Preferences > Add-ons**, click the arrow at the top right, choose **Install from Disk**, and pick the zip.
+
+   ![Install from Disk in the menu at the top right](images/install-1-menu.png)
+
+   Scene Command then appears in the list, already switched on.
+
+   ![Scene Command in the list of add-ons](images/install-2-enabled.png)
+
 3. In the 3D view press **N** and open the **Scene Command** tab.
+
+   ![The panel on the right and the command bar at the bottom](images/panel-en.png)
+
 4. If Claude Code is missing, the panel shows buttons to install it and sign in. They work on Windows only. On macOS and Linux, follow the [setup page](https://code.claude.com/docs/en/setup), then run `claude auth login` in a terminal.
 
 ## Use
@@ -50,7 +60,7 @@ Press **Type a command**, write what you want, and press Enter. For example:
 
 ## Tested
 
-Version 1.1.0: installing, the command bar and the code check, with automated tests in Blender 5.3.1 on Linux without a window. Version 1.0.0 was used on Windows with Blender 5.2.1. macOS has not been tested.
+Version 1.1.0: installing, the command bar and the code check, with automated tests in Blender 5.3.1 on Linux without a window, and in a Blender 5.2.1 window on Windows (installing, typing, selecting with the mouse and deleting, in both languages). Version 1.0.0 was used with real replies on Windows with Blender 5.2.1. macOS has not been tested.
 
 ## License
 
@@ -80,8 +90,18 @@ Version 1.1.0: installing, the command bar and the code check, with automated te
 
 1. نزّل الملف [scene_command-1.1.0.zip](dist/scene_command-1.1.0.zip) ولا تفك ضغطه.
 2. في بلندر افتح **Edit > Preferences > Add-ons**، اضغط السهم أعلى اليمين، اختر **Install from Disk**، ثم اختر الملف.
+
+   ![خيار Install from Disk في القائمة أعلى اليمين](images/install-1-menu.png)
+
+   بعدها تظهر Scene Command في القائمة وهي مفعّلة.
+
+   ![Scene Command في قائمة الإضافات](images/install-2-enabled.png)
+
 3. في نافذة المشهد اضغط حرف **N** وافتح تبويب **Scene Command**.
 4. من أعلى اللوحة اختر **عربي**.
+
+   ![اللوحة على اليمين وشريط الكتابة في الأسفل](images/panel-ar.png)
+
 5. إذا لم يكن Claude Code منصّباً، تظهر أزرار التنصيب وتسجيل الدخول، وهي تعمل على ويندوز فقط. على ماك ولينكس نصّبه من [صفحة التنصيب](https://code.claude.com/docs/en/setup)، ثم اكتب `claude auth login` في الطرفية. الإضافة لم تُجرَّب على ماك بعد.
 
 ### الاستخدام
