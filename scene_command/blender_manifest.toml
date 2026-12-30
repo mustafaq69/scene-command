@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "scene_command"
+version = "1.1.0"
+name = "Scene Command"
+tagline = "Type a command and Claude changes the open scene"
+maintainer = "mustafaq69"
+type = "add-on"
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+network = "Sends the command and a scene summary to Claude"
+files = "Runs the Claude Code program installed on this computer"
